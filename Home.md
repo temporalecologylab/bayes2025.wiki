@@ -11,12 +11,12 @@ Welcome to the bayes2025 wiki!
 * 2 September -- Christophe and how trees grow (ring width)
 * 16 September -- Jenna about how far bumble bees forage
 * 30 September -- Mao on how species traits affect seed masting
-* 14 October -- Deirdre on marine biodiversity or Ken 
-* 28 October -- Christophe or Ken 
+* 14 October -- Deirdre on marine biodiversity
+* 28 October -- Jacob? 
 * 4 November -- Aaron 
-* 18 November -- TBD
-* 2 December -- TBD
-* 16 December -- too late in term?
+* 18 November -- Abi on provenance trials 
+* 2 December -- Ken on winegrape phenology (survival modeling)
+* 16 December -- too late in term probably?
 
 ## Examples of talks from previous meetings (years ago)
 _But you do NOT have to give a talk, you can also have organized notes to work through on the board etc._
