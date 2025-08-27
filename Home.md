@@ -4,7 +4,7 @@ Welcome to the bayes2025 wiki!
 
 **When?** Tuesdays every other week at 3pm
 
-**Where?** Tony Sinclair Room (room 225) in Biodiversity Research Centre 
+**Where?** Darwin Room (room 303) in Biodiversity Research Centre 
 
 * 5 August -- discuss the format and everyone signs up for a week
 * 19 August **in Ralf Yorque (224) this week only!** -- Victor on HMM and seed production
