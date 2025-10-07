@@ -12,9 +12,8 @@ Welcome to the bayes2025 wiki!
 * 16 September -- Jenna about how far bumble bees forage
 * _30 September -- Truth & reconciliation (no meeting, but two weeks in a row next)_
 * 7 October -- Mao on how species traits affect seed masting
-* 14 October -- Deirdre on marine biodiversity
 * 28 October -- Abi (on multi-species provenance trials?)
-* 4 November -- Aaron (on birds?)  
+* 4 November -- Deirdre on marine biodiversity
 * 18 November -- Jacob Moutouama (on plants?)
 * 2 December -- Ken on winegrape phenology (survival modeling)
 * 16 December -- too late in term probably?
