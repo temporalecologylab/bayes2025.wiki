@@ -16,7 +16,6 @@ Welcome to the bayes2025 wiki!
 * 4 November -- Deirdre on marine biodiversity
 * 18 November -- Jacob Moutouama (on plants?)
 * 2 December -- Ken on winegrape phenology (survival modeling)
-* 16 December -- too late in term probably?
 
 ## Examples of talks from previous meetings (years ago)
 _But you do NOT have to give a talk, you can also have organized notes to work through on the board etc._
