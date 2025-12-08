@@ -14,8 +14,9 @@ Welcome to the bayes2025 wiki!
 * 24 March 2026
 * 7 April 2026
 
+_(I also booked 3 February in case folks want to meet then instead of 10 February.)_
 
-## Current schedule for 2025
+## Schedule for 2025
 
 **When?** Tuesdays every other week at 3pm
 
