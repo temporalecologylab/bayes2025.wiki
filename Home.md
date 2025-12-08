@@ -1,5 +1,20 @@
 Welcome to the bayes2025 wiki!
 
+## Schedule for 2026
+
+**When?** Tuesdays every other week at 3pm
+
+**Where?** Darwin Room (room 303) in Biodiversity Research Centre 
+
+* 13 January 2026
+* 27 January 2026
+* 10 February 2026 (Lizzie's group away)
+* 24 February 2026
+* 10 March 2026
+* 24 March 2026
+* 7 April 2026
+
+
 ## Current schedule for 2025
 
 **When?** Tuesdays every other week at 3pm
