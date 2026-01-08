@@ -8,7 +8,7 @@ Welcome to the bayes2025 wiki!
 
 * 13 January 2026
 * 27 January 2026
-* 10 February 2026 (Lizzie's group away)
+* 4 or 10 February 2026 (Lizzie's group away 10 Feb)
 * 24 February 2026
 * 10 March 2026
 * 24 March 2026
