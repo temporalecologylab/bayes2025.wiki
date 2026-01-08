@@ -6,7 +6,7 @@ Welcome to the bayes2025 wiki!
 
 **Where?** Darwin Room (room 303) in Biodiversity Research Centre 
 
-* 13 January 2026 -- Avery, how to estimate parameters for a mathematical model from some data on birds eating fruit
+* 13 January 2026 -- Avery on how to estimate parameters for a mathematical model from some data on birds eating fruit
 * 27 January 2026
 * 4 or 10 February 2026 (Lizzie's group away 10 Feb)
 * 24 February 2026
