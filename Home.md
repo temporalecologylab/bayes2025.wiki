@@ -9,8 +9,8 @@ Welcome to the bayes2025 wiki!
 _Tentative schedule _
 * 13 January -- Avery: estimating parameters from some data on birds eating fruit for a mathematical model 
 * 27 January -- Jenna! (Snacks from Mao)
-* 3 February -- Victor? (Snacks from Lizzie)
-* 10 February -- Aaron? (Snacks from Avery) 
+* 3 February -- Victor (Snacks from Lizzie)
+* 10 February -- Aaron (Snacks from Avery) 
 * 24 February -- Jeremy (Snacks from Lizzie) 
 * 10 March -- Mao (Snacks from Abby) 
 * 24 March -- Deirdre (Snacks from Jenna) 
