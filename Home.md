@@ -6,13 +6,15 @@ Welcome to the bayes2025 wiki!
 
 **Where?** Darwin Room (room 303) in Biodiversity Research Centre 
 
-* 13 January 2026 -- Avery: estimating parameters from some data on birds eating fruit for a mathematical model 
-* 27 January 2026 -- Jenna! (Snacks from **Lizzie**)
-* 3 or 10 February 2026 (Lizzie's group away 10 Feb)
-* 24 February 2026
-* 10 March 2026 -- Mao
-* 24 March 2026
-* 7 April 2026
+_Tentative schedule _
+* 13 January -- Avery: estimating parameters from some data on birds eating fruit for a mathematical model 
+* 27 January -- Jenna! (Snacks from Mao)
+* 3 February -- Victor? (Snacks from Lizzie)
+* 10 February -- Aaron? (Snacks from Avery) 
+* 24 February -- Jeremy (Snacks from Lizzie) 
+* 10 March -- Mao (Snacks from Abby) 
+* 24 March -- Deirdre (Snacks from Jenna) 
+* 7 April -- Abby (Snacks from Deirdre) 
 
 _(I also booked 3 February in case folks want to meet then instead of 10 February.)_
 
