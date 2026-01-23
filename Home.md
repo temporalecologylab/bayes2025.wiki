@@ -6,7 +6,7 @@ Welcome to the bayes2025 wiki!
 
 **Where?** Darwin Room (room 303) in Biodiversity Research Centre 
 
-_Tentative schedule _
+_Tentative schedule_
 * 13 January -- Avery: estimating parameters from some data on birds eating fruit for a mathematical model 
 * 27 January -- Jenna! (Snacks from Mao)
 * 3 February -- Victor (Snacks from Lizzie)
