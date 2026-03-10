@@ -12,8 +12,8 @@ Welcome to the bayes2025 wiki!
 * 10 February -- Aaron (Snacks from Avery) 
 * 24 February -- Jeremy (Snacks from Jenna) 
 * 10 March -- Mao (Snacks from Abby) 
-* 24 March -- Deirdre (Snacks from Jenna) 
-* 7 April -- Abby (Snacks from Deirdre) 
+* 24 March -- Deirdre (Snacks from Jeremy) 
+* 7 April -- Abi (Snacks from Deirdre) 
 
 ## Schedule for 2025
 
