@@ -11,7 +11,7 @@ Welcome to the bayes2025 wiki!
 * 3 February -- Victor on seed germination (Snacks from Lizzie)
 * 10 February -- Aaron (Snacks from Avery) 
 * 24 February -- Jeremy (Snacks from Jenna) 
-* 10 March -- Mao (Snacks from Abby) 
+* 10 March -- Mao (Snacks from Abi) 
 * 24 March -- Deirdre (Snacks from Jeremy) 
 * 7 April -- Abi (Snacks from Deirdre) 
 
