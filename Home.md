@@ -1,6 +1,21 @@
 Welcome to the bayes2025 wiki!
 
-## Schedule for 2026
+## Schedule for Fall 2026
+
+**When?** Tuesdays every other week at 3pm
+
+**Where?** Darwin Room (room 303) in Biodiversity Research Centre 
+
+* 8 September 
+* 22 September
+* 6 October (in BRC 225 this one week)
+* 20 October
+* 3 November
+* 17 November
+* 1 December 
+* 15 December
+
+## Schedule for Jan-Apr 2026
 
 **When?** Tuesdays every other week at 3pm
 
