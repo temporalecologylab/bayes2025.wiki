@@ -6,7 +6,6 @@ Welcome to the bayes2025 wiki!
 
 **Where?** Darwin Room (room 303) in Biodiversity Research Centre 
 
-* 8 September 
 * 22 September
 * 6 October (in BRC 225 this one week)
 * 20 October
