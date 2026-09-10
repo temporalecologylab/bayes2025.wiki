@@ -9,7 +9,7 @@ Welcome to the bayes2025 wiki!
 * 22 September: Jenna (snacks from Lizzie)
 * 6 October: Deirdre (snacks from Jenna)
 * 20 October: Mao (snacks from Victor)
-* 3 November: OPEN!
+* 3 November: OPEN! (snacks from Jeremy)
 * 17 November: Victor (snacks from Deirdre)
 * 1 December: Jeremy (snacks from Mao) 
 * 15 December (tentative, we discuss who is around)
