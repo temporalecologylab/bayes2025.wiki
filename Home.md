@@ -4,10 +4,10 @@ Welcome to the bayes2025 wiki!
 
 **When?** Tuesdays every other week at 3pm
 
-**Where?** Darwin Room (room 303) in Biodiversity Research Centre 
+**Where?** Darwin Room (room 303, except 6 Oct when we are in BRC 225) in Biodiversity Research Centre 
 
 * 22 September: Jenna (snacks from Lizzie)
-* 6 October (in BRC 225 this one week): Deirdre (snacks from Jenna)
+* 6 October: Deirdre (snacks from Jenna)
 * 20 October: Mao (snacks from Victor)
 * 3 November: OPEN!
 * 17 November: Victor (snacks from Deirdre)
