@@ -10,7 +10,7 @@ Welcome to the bayes2025 wiki!
 * 6 October: Deirdre (snacks from Jenna)
 * 13 October (snacks from Lizzie)
 * 20 October: Mao (snacks from Victor)
-* 3 November: Victor on seeds (snacks from Jeremy) ... Avery is away but could trade for later...
+* 3 November: Victor on seeds (snacks from Jeremy) 
 * 17 November: Victor on things that come from seeds (snacks from Deirdre)
 * 1 December: Jeremy (snacks from Mao) 
 * 15 December (tentative, we discuss who is around)
